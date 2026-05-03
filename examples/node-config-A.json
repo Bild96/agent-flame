@@ -1,0 +1,5 @@
+{
+  "PrivateKeyPath": "private-a.pem",
+  "Peers": [],
+  "Listen": ["tls://127.0.0.1:9001"]
+}
